@@ -2,7 +2,9 @@ import { useEffect, useState } from 'react';
 import atemateProject from './assets/atemate-project.png';
 import quizmateProject from './assets/quizmate-project.png';
 import mediscanProject from './assets/mediscan-project.png';
-const aboutPortrait = '/anuja-cutout.svg';
+const baseUrl = import.meta.env.BASE_URL;
+const aboutPortrait = `${baseUrl}anuja-cutout.svg`;
+const resumeUrl = `${baseUrl}resume.pdf`;
 
 const navItems = [
   ['hero', 'Home'],
@@ -21,7 +23,7 @@ function Navbar() {
       <nav className={open ? 'navlinks open' : 'navlinks'} aria-label="Primary navigation">
         {navItems.map(([id, label]) => <a key={id} href={`#${id}`} onClick={() => setOpen(false)}>{label}</a>)}
       </nav>
-      <a className="resume-link" href="/resume.pdf" target="_blank"><i className="fa-solid fa-arrow-up-right-from-square" /> Resume</a>
+      <a className="resume-link" href={resumeUrl} target="_blank"><i className="fa-solid fa-arrow-up-right-from-square" /> Resume</a>
       <button className="menu-button" type="button" aria-label="Toggle menu" onClick={() => setOpen(!open)}><span /><span /></button>
     </header>
   );
@@ -42,7 +44,7 @@ function Hero() {
         <h2>Potdar</h2>
         <div className="hero-description">Computer Science student passionate about software development, Java programming and building responsive full-stack applications.</div>
         <div className="hero-actions">
-          <a href="/resume.pdf" target="_blank"><i className="fa-solid fa-arrow-up-right-from-square" /> View Resume</a>
+          <a href={resumeUrl} target="_blank"><i className="fa-solid fa-arrow-up-right-from-square" /> View Resume</a>
           <a href="#projects"><i className="fa-solid fa-briefcase" /> View Projects</a>
         </div>
       </div>
