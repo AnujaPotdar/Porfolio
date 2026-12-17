@@ -562,13 +562,20 @@ i[class*="fa-"] {
   .experience-grid { grid-template-columns:1fr; }
 }
 @media(max-width:600px){
-  .hero { min-height:650px; }
-  .hero-photo { left:50%; width:62%; height:73%; opacity:.72; transform:translateX(-50%); }
-  .hero-description { max-width:65%; font-size:13px; }
-  .hero-copy h1 { font-size:58px; }
-  .hero-copy h2 { font-size:36px; }
-  .hero-role { display:none; }
-  .hero-actions { gap:20px; }
+  .hero { height:820px; min-height:820px; padding:76px 20px 0; align-items:flex-start; }
+  .hero-word { top:48%; font-size:25vw; }
+  .hero-copy { left:20px; top:112px; width:calc(100% - 40px); transform:none; }
+  .hero-copy>p { font-size:34px; }
+  .hero-copy h1 { font-size:62px; line-height:.82; margin-top:7px; }
+  .hero-copy h2 { font-size:62px; line-height:.86; margin:10px 0 16px; }
+  .hero-description { max-width:88%; font-size:13px; line-height:1.55; }
+  .hero-actions { gap:18px; margin-top:22px; flex-wrap:wrap; }
+  .hero-actions a { font-size:12px; }
+  .hero-photo { left:50%; bottom:-1px; width:82%; height:52%; opacity:.9; transform:translateX(-50%); }
+  .hero-role { display:block; left:auto; right:16px; top:auto; bottom:58px; transform:none; text-align:right; }
+  .hero-role span { font-size:13px; }
+  .hero-role strong { font-size:27px; }
+  .scroll-down { bottom:10px; }
   .about-main h2,.section-title,.contact>h2 { font-size:42px; }
   .strength-grid,.milestones,.passion-list { grid-template-columns:1fr 1fr; }
   .language-row { width:100%; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; }
