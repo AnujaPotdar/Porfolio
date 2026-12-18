@@ -76,9 +76,9 @@ function About() {
 
 function Skills() {
   const groups = [
-    ['fa-code', 'Programming Languages', ['Java', 'Python', 'C', 'JavaScript']],
-    ['fa-globe', 'Web Development', ['HTML', 'CSS', 'React', 'Node.js']],
-    ['fa-database', 'Databases', ['MySQL', 'Firebase', 'MongoDB']],
+    ['fa-code', 'Programming Languages', ['Java', 'Python', 'C', 'C++', 'C#', 'JavaScript']],
+    ['fa-globe', 'Web Development', ['HTML', 'CSS', 'React', 'Node.js', 'JSP', 'Servlet', 'Bootstrap']],
+    ['fa-database', 'Databases', ['MySQL', 'Firebase', 'MongoDB', 'JDBC']],
     ['fa-cloud', 'Cloud Platforms', ['Google Cloud', 'Firebase']],
     ['fa-wand-magic-sparkles', 'UI / UX & Design', ['Figma', 'Canva']],
     ['fa-code-branch', 'Version Control', ['Git', 'GitHub']],
@@ -166,12 +166,18 @@ function Experience() {
       <div className="experience-grid">
         <article className="experience-card experience-card-one" onAnimationEnd={(event) => event.currentTarget.classList.add('experience-arrived')}>
           <span className="experience-number">01</span>
+          <p className="experience-meta">Infoyashonand Technology Pvt. Ltd. | Web Developer Intern</p>
+          <h3>Web Developer Intern</h3>
+          <p>Currently working as a Web Developer Intern, contributing to real-world projects by developing and enhancing web applications, implementing user-friendly interfaces, and gaining hands-on experience with modern web technologies and industry practices.</p>
+        </article>
+        <article className="experience-card experience-card-two" onAnimationEnd={(event) => event.currentTarget.classList.add('experience-arrived')}>
+          <span className="experience-number">02</span>
           <p className="experience-meta">Sunbeam Infotech, Pune | Jan 2026</p>
           <h3>Java Intern</h3>
           <p>Built and optimized a Quiz Management System using Java (JSP, Servlets, JDBC, MySQL), enabling automated quiz execution and efficient result processing.</p>
         </article>
-        <article className="experience-card experience-card-two" onAnimationEnd={(event) => event.currentTarget.classList.add('experience-arrived')}>
-          <span className="experience-number">02</span>
+        <article className="experience-card experience-card-three" onAnimationEnd={(event) => event.currentTarget.classList.add('experience-arrived')}>
+          <span className="experience-number">03</span>
           <p className="experience-meta">ITNium Infotech, Sangli | May-June 2023</p>
           <h3>Intern</h3>
           <p>Developed a Student Management System using React.js and Node.js to manage student data and streamline administrative processes.</p>
