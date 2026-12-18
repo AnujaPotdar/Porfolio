@@ -166,7 +166,7 @@ function Experience() {
       <div className="experience-grid">
         <article className="experience-card experience-card-one" onAnimationEnd={(event) => event.currentTarget.classList.add('experience-arrived')}>
           <span className="experience-number">01</span>
-          <p className="experience-meta">Infoyashonand Technology Pvt. Ltd. | Web Developer Intern</p>
+          <p className="experience-meta">Infoyashonand Technology Pvt. Ltd.</p>
           <h3>Web Developer Intern</h3>
           <p>Currently working as a Web Developer Intern, contributing to real-world projects by developing and enhancing web applications, implementing user-friendly interfaces, and gaining hands-on experience with modern web technologies and industry practices.</p>
         </article>
